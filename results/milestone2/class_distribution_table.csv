@@ -1,0 +1,7 @@
+class_name,test,train,val
+circle,15,70,15
+cross,15,70,15
+diamond,15,70,15
+ring,15,70,15
+square,15,70,15
+triangle,15,70,15

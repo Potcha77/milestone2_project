@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minicv-milestone2"
+version = "0.2.0"
+description = "Educational image-processing and supervised machine-vision pipeline for Milestones 1 and 2"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "matplotlib"]
+
+[project.optional-dependencies]
+paper = ["torch"]
+
+[tool.setuptools.packages.find]
+include = ["minicv*", "minicv_ml*"]

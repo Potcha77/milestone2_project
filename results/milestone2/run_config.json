@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "images_per_class": 100,
+  "classes": [
+    "circle",
+    "square",
+    "triangle",
+    "diamond",
+    "cross",
+    "ring"
+  ],
+  "feature_pool_dimensionality": 191,
+  "mrmr_selected_k": 40,
+  "augmentation_transforms_per_train_image": 5,
+  "softmax_epochs": 25,
+  "cnn_epochs": 8,
+  "paper_epochs": 6
+}

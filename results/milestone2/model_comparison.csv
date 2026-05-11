@@ -1,0 +1,5 @@
+model,accuracy,macro_f1,weighted_f1,status
+knn_from_scratch,1.0,1.0,1.0,
+softmax_regression_from_scratch,1.0,1.0,1.0,
+cnn_from_scratch,0.9888888888888889,0.988876529477197,0.988876529477197,
+paper_convnext_tiny_pytorch,,,,PyTorch is required for the optional ConvNeXt paper benchmark. Install torch to run it.

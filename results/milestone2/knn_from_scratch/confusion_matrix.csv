@@ -1,0 +1,7 @@
+,circle,square,triangle,diamond,cross,ring
+circle,15,0,0,0,0,0
+square,0,15,0,0,0,0
+triangle,0,0,15,0,0,0
+diamond,0,0,0,15,0,0
+cross,0,0,0,0,15,0
+ring,0,0,0,0,0,15

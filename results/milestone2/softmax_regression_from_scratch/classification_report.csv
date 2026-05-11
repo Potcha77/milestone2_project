@@ -1,0 +1,7 @@
+class,precision,recall,f1,support
+circle,1.0,1.0,1.0,15
+square,1.0,1.0,1.0,15
+triangle,1.0,1.0,1.0,15
+diamond,1.0,1.0,1.0,15
+cross,1.0,1.0,1.0,15
+ring,1.0,1.0,1.0,15
